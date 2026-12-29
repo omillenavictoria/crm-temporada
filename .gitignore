@@ -1,0 +1,7 @@
+# dados e segredos nunca entram aqui
+.env
+*.csv
+*.xlsx
+*.json
+Thumbs.db
+desktop.ini
